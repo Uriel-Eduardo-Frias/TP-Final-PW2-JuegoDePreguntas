@@ -142,7 +142,12 @@ TP-Final-PW2-JuegoDePreguntas/
 
 ---
 
-## 👥 Equipo
+## 👥 Equipo — Programación Web 2 (UNLaM)
 
-Proyecto grupal de **Programación Web 2 (UNLaM)**.  
-Ver mi perfil y otros proyectos en [github.com/Uriel-Eduardo-Frias](https://github.com/Uriel-Eduardo-Frias).
+Proyecto desarrollado de forma colaborativa para el trabajo práctico final de *Programación Web 2*:
+
+- **Uriel Eduardo Frias** — [@Uriel-Eduardo-Frias](https://github.com/Uriel-Eduardo-Frias)
+- **Alan Castellanos** — [@Castellanos98Alan](https://github.com/Castellanos98Alan)
+- **Brian Arrojas** — [@BrianArrojas](https://github.com/BrianArrojas)
+- **AxeGaete** — [@AxeGaete](https://github.com/AxeGaete)
+- **Juan-ib21** — [@Juan-ib21](https://github.com/Juan-ib21)
